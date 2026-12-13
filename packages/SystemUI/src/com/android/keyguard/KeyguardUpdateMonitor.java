@@ -3921,6 +3921,7 @@ public class KeyguardUpdateMonitor implements TrustManager.TrustListener, CoreSt
         callback.onRefreshCarrierInfo();
         callback.onKeyguardVisibilityChanged(isKeyguardVisible());
         callback.onTelephonyCapable(mTelephonyCapable);
+        callback.onTimeZoneChanged(TimeZone.getDefault());
 
         synchronized (mSimDataLockObject) {
             for (Entry<Integer, SimData> data : mSimDatasBySlotId.entrySet()) {
